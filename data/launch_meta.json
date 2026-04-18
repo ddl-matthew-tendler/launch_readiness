@@ -1,0 +1,22 @@
+{
+  "launch_name": "NVX-201",
+  "brand_name": "Nuvexilumab",
+  "indication": "moderate-to-severe plaque psoriasis",
+  "company": "Novathera Biologics",
+  "target_launch_date": "2026-07-15",
+  "steerco_cadence": "Every Tuesday, 10:00 AM ET",
+  "steerco_members": [
+    "VP Launch", "Launch Director", "Brand GM",
+    "Head of Medical Affairs", "Head of Market Access", "Head of Supply Chain"
+  ],
+  "workstreams": [
+    {"name": "Supply & Manufacturing", "owner": "JK", "owner_full": "James Kowalski"},
+    {"name": "Medical Affairs",         "owner": "SR", "owner_full": "Sarah Rodriguez"},
+    {"name": "Market Access & Pricing", "owner": "TL", "owner_full": "Thomas Liu"},
+    {"name": "Commercial / Sales Force","owner": "AP", "owner_full": "Amanda Pierce"},
+    {"name": "Marketing & HCP Engagement","owner": "MN","owner_full": "Maya Nair"},
+    {"name": "Regulatory",              "owner": "BW", "owner_full": "Brian Walsh"},
+    {"name": "Patient Services & Hub",  "owner": "CH", "owner_full": "Carla Hughes"},
+    {"name": "Digital & Omnichannel",   "owner": "DK", "owner_full": "Derek Kim"}
+  ]
+}

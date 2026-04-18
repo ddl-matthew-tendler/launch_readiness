@@ -1,0 +1,5 @@
+environment: py311-sklearn
+hardware_tier: small-k8s
+app:
+  type: custom
+  entry: app.sh

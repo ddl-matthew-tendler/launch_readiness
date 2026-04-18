@@ -1,0 +1,86 @@
+{
+  "workstreams": {
+    "Supply & Manufacturing": {
+      "status": "RED",
+      "two_liner": "Q2 validation lot yielded 84% vs. 95% target; launch inventory projected at 112K of 180K units needed. Secondary packaging capacity at CMO unconfirmed beyond June 30.",
+      "delta": "DEGRADING",
+      "risks": [
+        "Q2 validation lot at 84% yield — re-run adds 6 weeks, compressing packaging window to 27 days",
+        "Secondary packaging capacity at PharmaPack NJ unconfirmed beyond June 30",
+        "CMO pre-audit: 3 critical findings in batch records; corrective actions due April 28"
+      ]
+    },
+    "Medical Affairs": {
+      "status": "GREEN",
+      "two_liner": "Phase IIIb enrollment on track (91/100 sites); KOL advisory board completed with 14/16 KOLs confirming speaker readiness. AAD symposium secured for July 18.",
+      "delta": "STABLE",
+      "risks": []
+    },
+    "Market Access & Pricing": {
+      "status": "GREEN",
+      "two_liner": "4 of 5 top commercial plans committed (68M lives); WAC approved at $4,200/month. United Healthcare P&T pending May.",
+      "delta": "STABLE",
+      "risks": [
+        "United Healthcare formulary commitment pending May P&T meeting",
+        "TX and FL Medicaid submissions pending June state board cycles"
+      ]
+    },
+    "Commercial / Sales Force": {
+      "status": "AMBER",
+      "two_liner": "HCP segmentation model pending commercial excellence approval — 8 weeks behind plan. Territory alignment and CRM configuration blocked until model is signed off.",
+      "delta": "STABLE",
+      "risks": [
+        "HCP segmentation model not approved by commercial excellence committee — review scheduled May 6",
+        "Territory alignment and dermatology CRM configuration blocked on segmentation sign-off",
+        "Specialist IC plan pending VP of Sales approval; expected April 25"
+      ]
+    },
+    "Marketing & HCP Engagement": {
+      "status": "AMBER",
+      "two_liner": "Digital HCP campaign delayed Q1→Q2 (new launch May 15); patient activation materials in round-3 MLR review. Detail aid shipped; speaker bureau confirmed.",
+      "delta": "IMPROVING",
+      "risks": [
+        "Digital HCP awareness campaign delayed to May 15 due to MLR revisions on MOA animation",
+        "Branded patient website and DTC materials pending final MLR approval (expected April 25)"
+      ]
+    },
+    "Regulatory": {
+      "status": "GREEN",
+      "two_liner": "FDA advisory committee voted 11-2 in favor; PAI complete with zero 483 observations. PDUFA date confirmed July 10 — 5 days before GTM.",
+      "delta": "STABLE",
+      "risks": []
+    },
+    "Patient Services & Hub": {
+      "status": "GREEN",
+      "two_liner": "Hub vendor onboarded; CRM integration validated. 28-FTE patient access team hired and trained; $0 copay program approved.",
+      "delta": "STABLE",
+      "risks": []
+    },
+    "Digital & Omnichannel": {
+      "status": "GREEN",
+      "two_liner": "HCP portal live in beta (143 users, 94% satisfaction); 100% of reps CRM-trained. Omnichannel playbook approved; branded patient site gated on MLR.",
+      "delta": "STABLE",
+      "risks": [
+        "Branded patient website pending MLR approval — gated on same cycle as patient activation materials"
+      ]
+    }
+  },
+  "overall": {
+    "overall_status": "AMBER",
+    "exec_narrative": "Launch readiness for NVX-201 is AMBER with 89 days to GTM. Supply & Manufacturing is the critical path risk — the Q2 validation lot yielded 84% against a 95% specification, leaving projected launch inventory at 112K units versus a 180K target; a re-run would add 6 weeks and compress packaging to 27 days, and secondary packaging capacity at PharmaPack NJ is unconfirmed beyond June 30. Commercial execution is the secondary amber: the HCP segmentation model is 8 weeks behind plan awaiting commercial excellence sign-off, blocking territory alignment and CRM configuration for the 318-person field force. Regulatory, Medical Affairs, Market Access, Patient Services, and Digital are all green — particularly noteworthy is the clean PAI with zero Form 483 observations. SteerCo priorities this week: (1) supply — obtain CMO commitment on packaging line availability and approve the EuroPack backup option ($1.2M premium); (2) commercial — expedite commercial excellence committee review of the segmentation model ahead of the May 6 scheduled date.",
+    "focus_areas": [
+      "Supply: CMO packaging capacity confirmation + EuroPack backup approval by EOW",
+      "Commercial: expedite HCP segmentation model review — target April 24, not May 6"
+    ]
+  },
+  "meta": {
+    "launch_name": "NVX-201",
+    "brand_name": "Nuvexilumab",
+    "indication": "moderate-to-severe plaque psoriasis",
+    "company": "Novathera Biologics",
+    "target_launch_date": "2026-07-15",
+    "steerco_cadence": "Every Tuesday, 10:00 AM ET"
+  },
+  "generated_at": "2026-04-17T04:00:00Z",
+  "from_cache": true
+}

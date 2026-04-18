@@ -1,0 +1,39 @@
+[
+  {"id": "sm-m1", "workstream": "Supply & Manufacturing", "title": "Q2 Validation Lot Release (95% yield target)", "due_date": "2026-04-30", "status": "AT_RISK", "owner": "JK"},
+  {"id": "sm-m2", "workstream": "Supply & Manufacturing", "title": "Secondary Packaging Capacity Confirmed at CMO", "due_date": "2026-05-01", "status": "AT_RISK", "owner": "JK"},
+  {"id": "sm-m3", "workstream": "Supply & Manufacturing", "title": "Primary API Synthesis Batch Complete", "due_date": "2026-05-10", "status": "AT_RISK", "owner": "JK"},
+  {"id": "sm-m4", "workstream": "Supply & Manufacturing", "title": "CMO Pre-Audit Critical Findings Closed", "due_date": "2026-04-28", "status": "IN_PROGRESS", "owner": "JK"},
+  {"id": "sm-m5", "workstream": "Supply & Manufacturing", "title": "CMO Site Qualification Audit", "due_date": "2026-05-12", "status": "UPCOMING", "owner": "JK"},
+  {"id": "sm-m6", "workstream": "Supply & Manufacturing", "title": "Launch Inventory Target (180K units) Achieved", "due_date": "2026-07-01", "status": "AT_RISK", "owner": "JK"},
+
+  {"id": "ma-m1", "workstream": "Medical Affairs", "title": "Phase IIIb RWE Study — 100% Site Activation", "due_date": "2026-05-01", "status": "ON_TRACK", "owner": "SR"},
+  {"id": "ma-m2", "workstream": "Medical Affairs", "title": "KOL Speaker Bureau Certification Complete", "due_date": "2026-05-15", "status": "ON_TRACK", "owner": "SR"},
+  {"id": "ma-m3", "workstream": "Medical Affairs", "title": "AAD Symposium — NVX-201 Data Presentation", "due_date": "2026-07-18", "status": "UPCOMING", "owner": "SR"},
+  {"id": "ma-m4", "workstream": "Medical Affairs", "title": "NEJM Phase III Manuscript Published", "due_date": "2026-06-01", "status": "ON_TRACK", "owner": "SR"},
+
+  {"id": "map-m1", "workstream": "Market Access & Pricing", "title": "United Healthcare P&T Committee Formulary Submission", "due_date": "2026-05-10", "status": "IN_PROGRESS", "owner": "TL"},
+  {"id": "map-m2", "workstream": "Market Access & Pricing", "title": "TX & FL Medicaid Formulary Submissions", "due_date": "2026-05-20", "status": "UPCOMING", "owner": "TL"},
+  {"id": "map-m3", "workstream": "Market Access & Pricing", "title": "All Target Payer P&T Submissions Complete", "due_date": "2026-05-30", "status": "ON_TRACK", "owner": "TL"},
+
+  {"id": "csf-m1", "workstream": "Commercial / Sales Force", "title": "HCP Segmentation Model — Commercial Excellence Approval", "due_date": "2026-05-06", "status": "AT_RISK", "owner": "AP"},
+  {"id": "csf-m2", "workstream": "Commercial / Sales Force", "title": "Territory Alignment Finalized & CRM Configured", "due_date": "2026-05-20", "status": "AT_RISK", "owner": "AP"},
+  {"id": "csf-m3", "workstream": "Commercial / Sales Force", "title": "100% Sales Force Training Completion", "due_date": "2026-06-01", "status": "IN_PROGRESS", "owner": "AP"},
+  {"id": "csf-m4", "workstream": "Commercial / Sales Force", "title": "Specialist IC Plan VP Approval", "due_date": "2026-04-25", "status": "IN_PROGRESS", "owner": "AP"},
+  {"id": "csf-m5", "workstream": "Commercial / Sales Force", "title": "National Sales Launch Meeting (Orlando)", "due_date": "2026-06-12", "status": "UPCOMING", "owner": "AP"},
+
+  {"id": "mhcp-m1", "workstream": "Marketing & HCP Engagement", "title": "Digital HCP Awareness Campaign Go-Live", "due_date": "2026-05-15", "status": "IN_PROGRESS", "owner": "MN"},
+  {"id": "mhcp-m2", "workstream": "Marketing & HCP Engagement", "title": "Branded Patient Website & DTC Materials MLR Approval", "due_date": "2026-04-25", "status": "IN_PROGRESS", "owner": "MN"},
+  {"id": "mhcp-m3", "workstream": "Marketing & HCP Engagement", "title": "All Launch Promotional Materials MLR-Approved", "due_date": "2026-05-30", "status": "ON_TRACK", "owner": "MN"},
+
+  {"id": "reg-m1", "workstream": "Regulatory", "title": "FDA PDUFA Date — NDA Decision", "due_date": "2026-07-10", "status": "ON_TRACK", "owner": "BW"},
+  {"id": "reg-m2", "workstream": "Regulatory", "title": "FDA Response to PI/PIL Label Submission", "due_date": "2026-06-05", "status": "UPCOMING", "owner": "BW"},
+  {"id": "reg-m3", "workstream": "Regulatory", "title": "Final Labeling Approved by FDA", "due_date": "2026-07-01", "status": "UPCOMING", "owner": "BW"},
+
+  {"id": "psh-m1", "workstream": "Patient Services & Hub", "title": "Hub Platform Full Go-Live Readiness", "due_date": "2026-07-01", "status": "ON_TRACK", "owner": "CH"},
+  {"id": "psh-m2", "workstream": "Patient Services & Hub", "title": "Specialty Pharmacy System Integration UAT", "due_date": "2026-05-15", "status": "ON_TRACK", "owner": "CH"},
+  {"id": "psh-m3", "workstream": "Patient Services & Hub", "title": "Patient Support Materials Printed & Distributed", "due_date": "2026-06-15", "status": "UPCOMING", "owner": "CH"},
+
+  {"id": "do-m1", "workstream": "Digital & Omnichannel", "title": "HCP Portal Full Launch (Public)", "due_date": "2026-06-01", "status": "ON_TRACK", "owner": "DK"},
+  {"id": "do-m2", "workstream": "Digital & Omnichannel", "title": "Branded Patient Website Go-Live", "due_date": "2026-05-01", "status": "IN_PROGRESS", "owner": "DK"},
+  {"id": "do-m3", "workstream": "Digital & Omnichannel", "title": "DTC Campaign Launch (TV + Digital)", "due_date": "2026-07-15", "status": "UPCOMING", "owner": "DK"}
+]

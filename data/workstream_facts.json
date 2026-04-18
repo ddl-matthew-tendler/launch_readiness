@@ -1,0 +1,486 @@
+[
+  {
+    "id": "sm-001",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Q2 2026 drug substance validation lot yielded 84% — below the 95% release specification; root cause investigation initiated but not yet closed.",
+    "severity": "critical",
+    "updated_at": "2026-04-10",
+    "owner": "JK",
+    "milestone_id": "sm-m1"
+  },
+  {
+    "id": "sm-002",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Secondary packaging capacity at CMO (PharmaPack NJ) unconfirmed beyond June 30, 2026 — competing program occupying line 3 through Q3.",
+    "severity": "critical",
+    "updated_at": "2026-04-08",
+    "owner": "JK",
+    "milestone_id": "sm-m2"
+  },
+  {
+    "id": "sm-003",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Primary API synthesis running 11 days behind schedule due to solvent (DMF) allocation shortage at contract API manufacturer.",
+    "severity": "high",
+    "updated_at": "2026-04-12",
+    "owner": "JK",
+    "milestone_id": "sm-m3"
+  },
+  {
+    "id": "sm-004",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "CMO site qualification audit scheduled May 12; pre-audit gap assessment identified 3 critical findings in batch record documentation — corrective actions due April 28.",
+    "severity": "high",
+    "updated_at": "2026-04-14",
+    "owner": "JK",
+    "milestone_id": "sm-m4"
+  },
+  {
+    "id": "sm-005",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Launch inventory target: 180,000 units by July 1. Current projected output from Q2 batch: 112,000 units — 38% below target if validation lot is not re-run.",
+    "severity": "critical",
+    "updated_at": "2026-04-15",
+    "owner": "JK",
+    "milestone_id": "sm-m1"
+  },
+  {
+    "id": "sm-006",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Cold-chain distribution partner (ColdLink Logistics) contracts executed; depots in NJ, TX, IL validated and ready.",
+    "severity": "low",
+    "updated_at": "2026-03-20",
+    "owner": "JK",
+    "milestone_id": null
+  },
+  {
+    "id": "sm-007",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Re-run of the Q2 validation lot would require 6 additional weeks — pushing drug substance availability to June 18, compressing the packaging window to 27 days.",
+    "severity": "critical",
+    "updated_at": "2026-04-15",
+    "owner": "JK",
+    "milestone_id": "sm-m1"
+  },
+  {
+    "id": "sm-008",
+    "workstream": "Supply & Manufacturing",
+    "fact_text": "Backup packaging slot at alternate CMO (EuroPack GmbH, Frankfurt) available in late June — cost premium estimated at $1.2M; business case pending VP approval.",
+    "severity": "high",
+    "updated_at": "2026-04-16",
+    "owner": "JK",
+    "milestone_id": "sm-m2"
+  },
+
+  {
+    "id": "ma-001",
+    "workstream": "Medical Affairs",
+    "fact_text": "Phase IIIb real-world evidence study enrollment on track: 91 of 100 sites activated as of April 10.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "SR",
+    "milestone_id": "ma-m1"
+  },
+  {
+    "id": "ma-002",
+    "workstream": "Medical Affairs",
+    "fact_text": "KOL advisory board meeting completed March 28; 14 of 16 KOLs expressed strong willingness to speak at launch symposia.",
+    "severity": "low",
+    "updated_at": "2026-03-28",
+    "owner": "SR",
+    "milestone_id": "ma-m2"
+  },
+  {
+    "id": "ma-003",
+    "workstream": "Medical Affairs",
+    "fact_text": "Medical information response documents finalized for all 18 anticipated launch queries; MSL field training completed 100%.",
+    "severity": "low",
+    "updated_at": "2026-04-01",
+    "owner": "SR",
+    "milestone_id": null
+  },
+  {
+    "id": "ma-004",
+    "workstream": "Medical Affairs",
+    "fact_text": "AAD 2026 annual meeting symposium secured for July 18; abstract and poster presentation accepted — strong scientific presence at launch week.",
+    "severity": "low",
+    "updated_at": "2026-03-15",
+    "owner": "SR",
+    "milestone_id": "ma-m3"
+  },
+  {
+    "id": "ma-005",
+    "workstream": "Medical Affairs",
+    "fact_text": "Compassionate use / EAP program active in 4 EU markets; positive safety signal to date — no new adverse events above background rate.",
+    "severity": "low",
+    "updated_at": "2026-04-05",
+    "owner": "SR",
+    "milestone_id": null
+  },
+  {
+    "id": "ma-006",
+    "workstream": "Medical Affairs",
+    "fact_text": "Publication plan on track: 2 Phase III manuscripts accepted at JAAD; 1 PASI-90 responder analysis in review at NEJM.",
+    "severity": "low",
+    "updated_at": "2026-03-30",
+    "owner": "SR",
+    "milestone_id": null
+  },
+  {
+    "id": "ma-007",
+    "workstream": "Medical Affairs",
+    "fact_text": "Speaker bureau of 48 certified KOLs confirmed across all 10 target geographies; logistics partner contracted.",
+    "severity": "low",
+    "updated_at": "2026-04-02",
+    "owner": "SR",
+    "milestone_id": null
+  },
+
+  {
+    "id": "map-001",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "Formulary strategy finalized; P&T submission packages sent to 88% of target commercial payers — on schedule for Q3 formulary cycle.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "TL",
+    "milestone_id": "map-m1"
+  },
+  {
+    "id": "map-002",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "Early formulary coverage commitments received from 4 of top 5 commercial plans (combined 68M lives); United Healthcare commitment pending May P&T meeting.",
+    "severity": "medium",
+    "updated_at": "2026-04-12",
+    "owner": "TL",
+    "milestone_id": "map-m1"
+  },
+  {
+    "id": "map-003",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "WAC pricing approved at $4,200/month by executive pricing committee March 15; net price and gross-to-net model finalized.",
+    "severity": "low",
+    "updated_at": "2026-03-15",
+    "owner": "TL",
+    "milestone_id": null
+  },
+  {
+    "id": "map-004",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "Patient assistance program design approved; hub operations contract with SpecialtyAssist executed March 20.",
+    "severity": "low",
+    "updated_at": "2026-03-20",
+    "owner": "TL",
+    "milestone_id": null
+  },
+  {
+    "id": "map-005",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "2 regional Medicaid submissions pending state formulary cycle (TX and FL boards meet in June); coverage expected 60 days post-launch.",
+    "severity": "medium",
+    "updated_at": "2026-04-10",
+    "owner": "TL",
+    "milestone_id": "map-m2"
+  },
+  {
+    "id": "map-006",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "Specialty pharmacy network contracts executed with CVS Specialty, Accredo, and AcariaHealth — covering 94% of target volume.",
+    "severity": "low",
+    "updated_at": "2026-03-25",
+    "owner": "TL",
+    "milestone_id": null
+  },
+  {
+    "id": "map-007",
+    "workstream": "Market Access & Pricing",
+    "fact_text": "ICER value framework review published — NVX-201 rated 'cost-effective at WAC'; no payer pushback anticipated.",
+    "severity": "low",
+    "updated_at": "2026-03-01",
+    "owner": "TL",
+    "milestone_id": null
+  },
+
+  {
+    "id": "csf-001",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "HCP segmentation model completed by analytics team but not yet approved by commercial excellence committee — scheduled for review May 6, 8 weeks behind original plan.",
+    "severity": "high",
+    "updated_at": "2026-04-14",
+    "owner": "AP",
+    "milestone_id": "csf-m1"
+  },
+  {
+    "id": "csf-002",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "Field deployment roster finalized at 318 reps across 6 regions; territory alignment cannot be locked until segmentation model is approved.",
+    "severity": "high",
+    "updated_at": "2026-04-12",
+    "owner": "AP",
+    "milestone_id": "csf-m2"
+  },
+  {
+    "id": "csf-003",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "Sales force training curriculum delivered; 76% completion rate against 90% target at T-90. 74 reps in the Southeast region have not completed the core modules.",
+    "severity": "medium",
+    "updated_at": "2026-04-15",
+    "owner": "AP",
+    "milestone_id": "csf-m3"
+  },
+  {
+    "id": "csf-004",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "Incentive compensation plan approved for primary care; specialist IC plan pending VP of Sales sign-off — expected April 25.",
+    "severity": "medium",
+    "updated_at": "2026-04-10",
+    "owner": "AP",
+    "milestone_id": "csf-m4"
+  },
+  {
+    "id": "csf-005",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "Launch meeting venue (Orlando, FL) booked for June 10-12; agenda in draft; keynote speaker confirmed.",
+    "severity": "low",
+    "updated_at": "2026-04-01",
+    "owner": "AP",
+    "milestone_id": null
+  },
+  {
+    "id": "csf-006",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "CRM configuration complete for primary care territories; dermatology specialist CRM workflow pending territory alignment — estimated 3-week build once alignment locked.",
+    "severity": "medium",
+    "updated_at": "2026-04-10",
+    "owner": "AP",
+    "milestone_id": "csf-m2"
+  },
+  {
+    "id": "csf-007",
+    "workstream": "Commercial / Sales Force",
+    "fact_text": "National Sales Director hired (start date May 5) — backfilled after previous NSD departure in February; 6-week onboarding window compresses pre-launch oversight.",
+    "severity": "medium",
+    "updated_at": "2026-04-08",
+    "owner": "AP",
+    "milestone_id": null
+  },
+
+  {
+    "id": "mhcp-001",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Core promotional claims approved by medical-legal-regulatory (MLR) review committee March 10; PASI-90 superiority claim cleared.",
+    "severity": "low",
+    "updated_at": "2026-03-10",
+    "owner": "MN",
+    "milestone_id": null
+  },
+  {
+    "id": "mhcp-002",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Digital HCP awareness campaign (dermatologist-targeted programmatic) delayed from Q1 to Q2 due to 2-round MLR revision on mechanism-of-action animation — new launch date May 15.",
+    "severity": "medium",
+    "updated_at": "2026-04-10",
+    "owner": "MN",
+    "milestone_id": "mhcp-m1"
+  },
+  {
+    "id": "mhcp-003",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Patient activation materials (branded website, 'Start the Conversation' guide) in final MLR review — round 3 comments received; approval expected April 25.",
+    "severity": "medium",
+    "updated_at": "2026-04-14",
+    "owner": "MN",
+    "milestone_id": "mhcp-m2"
+  },
+  {
+    "id": "mhcp-004",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Speaker bureau confirmed with 48 certified KOLs; 12 regional launch symposia planned for Q3 — invitations sent.",
+    "severity": "low",
+    "updated_at": "2026-04-05",
+    "owner": "MN",
+    "milestone_id": null
+  },
+  {
+    "id": "mhcp-005",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Detail aid (tablet-based) approved and printed; 318 copies shipped to field for launch meeting — ahead of schedule.",
+    "severity": "low",
+    "updated_at": "2026-04-12",
+    "owner": "MN",
+    "milestone_id": null
+  },
+  {
+    "id": "mhcp-006",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "Social media strategy approved; disease-awareness unbranded campaign active since March 1 — 2.1M dermatologist-adjacent impressions to date.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "MN",
+    "milestone_id": null
+  },
+  {
+    "id": "mhcp-007",
+    "workstream": "Marketing & HCP Engagement",
+    "fact_text": "DTC (direct-to-consumer) TV spot production complete; media buy confirmed for Q3 — pending branded site approval before airing.",
+    "severity": "medium",
+    "updated_at": "2026-04-08",
+    "owner": "MN",
+    "milestone_id": "mhcp-m2"
+  },
+
+  {
+    "id": "reg-001",
+    "workstream": "Regulatory",
+    "fact_text": "FDA advisory committee voted 11-2 in favor of approval for moderate-to-severe plaque psoriasis; PDUFA date confirmed July 10, 2026.",
+    "severity": "low",
+    "updated_at": "2026-03-20",
+    "owner": "BW",
+    "milestone_id": "reg-m1"
+  },
+  {
+    "id": "reg-002",
+    "workstream": "Regulatory",
+    "fact_text": "Manufacturing pre-approval inspection (PAI) completed April 1 with zero Form 483 observations — best-case outcome.",
+    "severity": "low",
+    "updated_at": "2026-04-01",
+    "owner": "BW",
+    "milestone_id": "reg-m2"
+  },
+  {
+    "id": "reg-003",
+    "workstream": "Regulatory",
+    "fact_text": "Label negotiations complete; prescribing information (PI) and patient information leaflet (PIL) final versions submitted to FDA April 5.",
+    "severity": "low",
+    "updated_at": "2026-04-05",
+    "owner": "BW",
+    "milestone_id": "reg-m3"
+  },
+  {
+    "id": "reg-004",
+    "workstream": "Regulatory",
+    "fact_text": "Post-marketing commitment schedule agreed with FDA: 1 required PMR (pediatric study) and 2 voluntary commitments; REMS not required.",
+    "severity": "low",
+    "updated_at": "2026-04-08",
+    "owner": "BW",
+    "milestone_id": null
+  },
+  {
+    "id": "reg-005",
+    "workstream": "Regulatory",
+    "fact_text": "EU MAA under rolling review at EMA; EU approval expected Q1 2027 — no risk to US launch.",
+    "severity": "low",
+    "updated_at": "2026-03-15",
+    "owner": "BW",
+    "milestone_id": null
+  },
+  {
+    "id": "reg-006",
+    "workstream": "Regulatory",
+    "fact_text": "DEA scheduling review confirmed not applicable — NVX-201 is a biologic with no scheduling concerns.",
+    "severity": "low",
+    "updated_at": "2026-02-15",
+    "owner": "BW",
+    "milestone_id": null
+  },
+
+  {
+    "id": "psh-001",
+    "workstream": "Patient Services & Hub",
+    "fact_text": "Hub vendor SpecialtyConnect onboarded; CRM integration with specialty pharmacies tested and validated April 8.",
+    "severity": "low",
+    "updated_at": "2026-04-08",
+    "owner": "CH",
+    "milestone_id": "psh-m1"
+  },
+  {
+    "id": "psh-002",
+    "workstream": "Patient Services & Hub",
+    "fact_text": "Patient access team (28 FTEs) hired and trained; go-live readiness confirmed for July 1 — 2 weeks ahead of launch.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "CH",
+    "milestone_id": null
+  },
+  {
+    "id": "psh-003",
+    "workstream": "Patient Services & Hub",
+    "fact_text": "$0 copay program approved for commercially insured patients with household income below $100K; foundation grant funding secured for uninsured patients.",
+    "severity": "low",
+    "updated_at": "2026-03-25",
+    "owner": "CH",
+    "milestone_id": null
+  },
+  {
+    "id": "psh-004",
+    "workstream": "Patient Services & Hub",
+    "fact_text": "Prior authorization support tool live on HCP portal — 94% of test cases auto-approved in under 4 hours.",
+    "severity": "low",
+    "updated_at": "2026-04-05",
+    "owner": "CH",
+    "milestone_id": null
+  },
+  {
+    "id": "psh-005",
+    "workstream": "Patient Services & Hub",
+    "fact_text": "Reimbursement hotline staffed and tested; average handle time 3.2 minutes vs. 5-minute benchmark — exceeds target.",
+    "severity": "low",
+    "updated_at": "2026-04-12",
+    "owner": "CH",
+    "milestone_id": null
+  },
+
+  {
+    "id": "do-001",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "HCP portal (nuvexilumab.com/hcp) launched in beta April 1; 143 registered dermatologists with 94% satisfaction score on post-visit survey.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "DK",
+    "milestone_id": "do-m1"
+  },
+  {
+    "id": "do-002",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "Veeva CRM fully configured for launch; 100% of reps have completed CRM training module as of April 12.",
+    "severity": "low",
+    "updated_at": "2026-04-12",
+    "owner": "DK",
+    "milestone_id": null
+  },
+  {
+    "id": "do-003",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "Patient journey mapping complete across all 5 touchpoints (awareness → diagnosis → prescription → access → adherence); omnichannel playbook approved by marketing.",
+    "severity": "low",
+    "updated_at": "2026-04-05",
+    "owner": "DK",
+    "milestone_id": null
+  },
+  {
+    "id": "do-004",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "Social listening dashboard live since March 1; brand mention tracking, competitor sentiment monitoring active — no adverse signals detected.",
+    "severity": "low",
+    "updated_at": "2026-04-10",
+    "owner": "DK",
+    "milestone_id": null
+  },
+  {
+    "id": "do-005",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "Email marketing automation (HCP nurture sequences) configured in Salesforce Marketing Cloud; DTC retargeting pixels deployed on disease-awareness site.",
+    "severity": "low",
+    "updated_at": "2026-04-08",
+    "owner": "DK",
+    "milestone_id": null
+  },
+  {
+    "id": "do-006",
+    "workstream": "Digital & Omnichannel",
+    "fact_text": "Branded patient website pending final MLR approval — gated on same content review cycle as patient activation materials (expected April 25).",
+    "severity": "medium",
+    "updated_at": "2026-04-14",
+    "owner": "DK",
+    "milestone_id": "do-m2"
+  }
+]
