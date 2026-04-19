@@ -4,6 +4,7 @@ var _antd = antd;
 var ConfigProvider = _antd.ConfigProvider;
 var Button = _antd.Button;
 var Drawer = _antd.Drawer;
+var Modal = _antd.Modal;
 var Spin = _antd.Spin;
 var Tag = _antd.Tag;
 var Switch = _antd.Switch;
@@ -97,6 +98,86 @@ function DominoMark() {
   );
 }
 
+// ── About Modal ───────────────────────────────────────────────
+function AboutModal(props) {
+  var items = [
+    {
+      icon: '📋',
+      job: 'Roll up launch status before SteerCo',
+      before: 'Someone spends 2–3 hours every Monday emailing workstream leads, copying numbers into a slide, and guessing at an overall RAG.',
+      after: 'The board synthesizes all 8 workstreams automatically — the Launch Director opens one URL Tuesday morning and the story is already written.'
+    },
+    {
+      icon: '🔍',
+      job: 'Understand why something is at risk, not just that it is',
+      before: 'The red tile says "Supply: Red." Nobody in the room knows if that means a recall risk or a paperwork delay.',
+      after: 'One click opens the full analysis — specific yield numbers, which corrective actions are open, who owns them, and what the next milestone is.'
+    },
+    {
+      icon: '🤝',
+      job: 'Align the SteerCo on where to spend the meeting',
+      before: 'The first 20 minutes of every SteerCo is spent orienting people — "wait, what\'s the supply issue again?"',
+      after: 'Everyone arrives with the same two-sentence summary of each workstream. The meeting starts at the decision, not the recap.'
+    },
+    {
+      icon: '📎',
+      job: 'Prove the AI used real facts, not guesses',
+      before: 'When an AI writes a summary, there\'s no way to know if it made something up.',
+      after: 'Every workstream analysis shows exactly which facts the model used — click any tile, scroll to "What the Model Used."'
+    }
+  ];
+
+  return h(Modal, {
+    open: props.open,
+    onCancel: props.onClose,
+    footer: null,
+    width: 620,
+    title: h('div', { style: { display: 'flex', alignItems: 'center', gap: 10 } },
+      h('div', { style: { width: 28, height: 28, borderRadius: 6, background: '#543FDE', display: 'flex', alignItems: 'center', justifyContent: 'center' } },
+        h('span', { style: { color: 'white', fontSize: 14, fontWeight: 700 } }, '?')
+      ),
+      h('span', { style: { fontWeight: 700, fontSize: 16 } }, 'About this app')
+    )
+  },
+    // Workflow phase tag
+    h('div', { style: { marginBottom: 20 } },
+      h('span', { style: { fontSize: 11, fontWeight: 600, color: '#8F8FA3', textTransform: 'uppercase', letterSpacing: '0.08em', marginRight: 8 } }, 'Workflow phase'),
+      h('span', { style: { fontSize: 12, fontWeight: 600, padding: '3px 10px', background: '#EEF0FF', color: '#3B23D1', borderRadius: 4, border: '1px solid #C4BAFF' } },
+        'Commercial Launch Execution — SteerCo Readiness Review'
+      )
+    ),
+
+    // Intro
+    h('p', { style: { fontSize: 14, lineHeight: 1.65, color: '#4B4B5A', marginBottom: 20 } },
+      'A pharmaceutical launch involves dozens of teams working in parallel for 12–18 months. Every week, a Launch Steering Committee (SteerCo) needs a single answer: ',
+      h('em', null, 'are we on track, and if not, what specifically needs to be fixed before next Tuesday?'),
+      ' This app answers that question automatically.'
+    ),
+
+    // Jobs
+    h('div', { style: { display: 'flex', flexDirection: 'column', gap: 16 } },
+      items.map(function(item, i) {
+        return h('div', { key: i, style: { background: '#FAFAFA', border: '1px solid #E8E8EE', borderRadius: 8, padding: '14px 16px' } },
+          h('div', { style: { display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10 } },
+            h('span', { style: { fontSize: 18 } }, item.icon),
+            h('span', { style: { fontWeight: 600, fontSize: 13, color: '#2E2E38' } }, item.job)
+          ),
+          h('div', { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 } },
+            h('div', { style: { background: '#FEF2F2', borderRadius: 6, padding: '8px 10px' } },
+              h('div', { style: { fontSize: 10, fontWeight: 700, color: '#991B1B', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: 4 } }, 'Before'),
+              h('div', { style: { fontSize: 12, lineHeight: 1.55, color: '#4B4B5A' } }, item.before)
+            ),
+            h('div', { style: { background: '#F0FDF4', borderRadius: 6, padding: '8px 10px' } },
+              h('div', { style: { fontSize: 10, fontWeight: 700, color: '#14532D', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: 4 } }, 'After'),
+              h('div', { style: { fontSize: 12, lineHeight: 1.55, color: '#4B4B5A' } }, item.after)
+            )
+          )
+        );
+      })
+    )
+  );
+}
+
 // ── TopBar ────────────────────────────────────────────────────
 function TopBar(props) {
   return h('div', { className: 'top-bar' },
@@ -105,6 +186,21 @@ function TopBar(props) {
       h('span', { className: 'top-bar-title' }, 'Launch Readiness Board')
     ),
     h('div', { className: 'top-bar-spacer' }),
+    h('button', {
+      onClick: props.onAbout,
+      style: {
+        background: 'transparent',
+        border: '1px solid rgba(255,255,255,0.25)',
+        borderRadius: 4,
+        color: '#C0C0D0',
+        fontSize: 12,
+        fontWeight: 500,
+        padding: '3px 10px',
+        cursor: 'pointer',
+        marginRight: 12,
+        fontFamily: 'inherit'
+      }
+    }, 'About'),
     h('div', { className: 'top-bar-toggle' },
       h('span', null, 'Live LLM'),
       h(Switch, {
@@ -376,6 +472,10 @@ function App() {
   var liveMode = _liveMode[0];
   var setLiveMode = _liveMode[1];
 
+  var _aboutOpen = useState(false);
+  var aboutOpen = _aboutOpen[0];
+  var setAboutOpen = _aboutOpen[1];
+
   var _selectedWs = useState(null);
   var selectedWs = _selectedWs[0];
   var setSelectedWs = _selectedWs[1];
@@ -465,7 +565,12 @@ function App() {
     h('div', { className: 'app-shell' },
       h(TopBar, {
         liveMode: liveMode,
-        onToggleLive: function(v) { setLiveMode(v); }
+        onToggleLive: function(v) { setLiveMode(v); },
+        onAbout: function() { setAboutOpen(true); }
+      }),
+      h(AboutModal, {
+        open: aboutOpen,
+        onClose: function() { setAboutOpen(false); }
       }),
       loading
         ? h('div', { style: { display: 'flex', alignItems: 'center', justifyContent: 'center', flex: 1, minHeight: 400 } },
